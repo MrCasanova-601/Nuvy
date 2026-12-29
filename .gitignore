@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# --- Nuvy ---
+# Secretos: NUNCA subir
+.env
+*.env
+
+# Flutter / Dart
+mobile/build/
+mobile/.dart_tool/
+
+# Sistema y editor
+Thumbs.db
+.vscode/
